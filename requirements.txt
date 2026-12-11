@@ -15,7 +15,7 @@ isodate==0.7.2
 lxml==6.1.0
 pillow==12.2.0
 polib==1.2.0
-python-dotenv @ file:///C:/Users/ATS/Downloads/python_dotenv-1.2.2-py3-none-any.whl
+python-dotenv==1.2.2
 python-gettext==5.0
 pytz==2026.2
 requests==2.33.1
